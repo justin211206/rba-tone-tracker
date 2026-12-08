@@ -2,6 +2,8 @@
 
 **Live demo:** https://rba-tone-tracker-z7drt2rtfb4ms5nmevcnqu.streamlit.app/
 
+**Use case brief:** [How this could be piloted in a team](USE_CASE_BRIEF.md)
+
 How hawkish or dovish does the Reserve Bank of Australia sound, and does that tone help predict its next cash rate decision?
 
 This project collects every RBA monetary policy decision statement since 2015, uses an LLM to label each sentence as **hawkish**, **neutral** or **dovish**, turns those labels into a tone index for each meeting, and checks whether the index helps predict the direction of the next cash rate decision. A Streamlit dashboard shows the tone index against the cash rate and lets you open any meeting to see the sentence-level labels behind its score.
@@ -62,7 +64,7 @@ Walk-forward test, Jul 2020 to Sep 2026 (61 meetings: 39 holds, 18 rises, 4 cuts
 
 ## Risks and safeguards
 
-- **Hallucination:** the model only returns a label and a number for each sentence. It never rewrites the text, so every score can be traced back to the RBA's original words. Invalid output is caught by code.
+- **Incorrect or misattributed output:** the model only returns a label for each numbered sentence, so it cannot rewrite the stored text, and invalid output is caught by code. This does not stop a wrong label or an inaccurate AI summary, which is why the human check matters.
 - **Human review:** a hand-labelled random sample (30 sentences) measured how often the AI agrees with a person: 67%.
 - **Transparency:** calculated figures (cash rate, changes, tone index) are shown separately from AI-generated summaries.
 - **Data:** only public RBA publications are used. No personal data. The API key is never stored in the code or repo.
