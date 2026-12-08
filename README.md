@@ -45,7 +45,7 @@ Walk-forward test, Jul 2020 to Sep 2026 (61 meetings: 39 holds, 18 rises, 4 cuts
 - Word-list tone: 0.13
 
 **What this means**
-- The LLM labels agree with a person more often than the word list does (67% vs 40%), and its tone index carries more signal (0.51 vs 0.13).
+- The LLM labels agree with a person more often than the word list does (67% vs 40%), and its tone index has a stronger association with the next decision across all meetings (0.51 vs 0.13).
 - But tone on its own did not beat simple rules at predicting the next move. "Repeat last move" was the best method (72%).
 - A likely reason: the training period (2015 to mid 2020) contained no rate rises, so the model could not predict the 2022 hiking cycle until it had seen one. This is a regime change problem, not just a modelling one.
 - The correlation is measured across all meetings, not only the test period, and part of it may reflect the fact that rate moves tend to follow each other.
