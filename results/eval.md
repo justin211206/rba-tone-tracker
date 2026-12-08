@@ -18,6 +18,11 @@ Next decisions in test period: {'hold': 39, 'up': 18, 'down': 4}
 - LLM tone: 0.51
 - Word-list tone: 0.13
 
+## Agreement with my own labels (30 sentences I labelled by hand)
+
+- LLM agrees with me: 67%
+- Word list agrees with me: 40%
+
 ## How to read this
 
 - Most meetings are holds, so 'Always hold' is a strong baseline. A method is only useful if it beats it.
