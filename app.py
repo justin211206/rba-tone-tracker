@@ -88,7 +88,7 @@ with st.expander("Method, limitations and risks"):
         """
 - **Method:** each statement is split into sentences. An LLM labels each one hawkish, neutral or dovish
   (one API call per statement, temperature 0, JSON output checked by code). A simple word list gives a baseline to compare against.
-- **Human review:** a random sample of sentences is labelled by hand to check the AI (see `review.py`).
+- **Human review:** I hand-labelled a random sample of 30 sentences without seeing the AI's labels. The LLM agreed with me on 67% (20 of 30), against 40% for the word list. This is agreement with one person, not a definitive accuracy measure.
 - **Limitations:** small sample of meetings; tone is only one input to RBA decisions; the word list is hand-written and basic;
   sentence splitting is rule-based and can make mistakes.
 - **Risks:** LLM labels can be wrong or inconsistent, so outputs are for exploration only, not advice.
