@@ -1,0 +1,7 @@
+streamlit>=1.50
+pandas>=2.1
+altair>=5
+requests
+beautifulsoup4
+scikit-learn
+openai>=1.40
